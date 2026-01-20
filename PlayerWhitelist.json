@@ -1,0 +1,24 @@
+{
+	"WhitelistedUsers": [
+		{
+			"userid": 8826227005,
+			"attackable": false,
+			"level": 900,
+			"tags": [
+				{
+					"text": "aero",
+					"color": [255, 255, 255]
+				}
+			]
+		}
+	],
+	"BlacklistedUsers": {
+		"111111111": "ur banned from using ts"
+	},
+	"Announcement": {
+		"text": "",
+		"expiretime": 0,
+		"targets": "all"
+	},
+	"KillVape": false
+}
